@@ -43,7 +43,7 @@ I've been practicing RAG and agentic coding workflows since before these terms e
 
 <img src="https://github.com/hatgit/forex-gpt/assets/5213035/c461f57b-d977-4c95-bc9f-de6abac01501" width="5%" height="auto">
 
-[Forex-GPT.ai](https://forex-gpt.ai/) is an AI-powered financial analysis platform I built from scratch starting May 2023. Now serving 3,000+ users with 10,000+ conversations and 800+ Stripe transactions.
+[Forex-GPT.ai](https://forex-gpt.ai/) is an AI-powered financial analysis platform I built from scratch starting May 2023. Now serving 11,000+ users with 10,000+ conversations and 800+ customer payments.
 
 **Tech stack**: Python/AsyncIO backend, React/Vite frontend, MCP server architecture, real-time sentiment scoring, TTS narration, voice-activated trading demos.
 
